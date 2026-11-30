@@ -27,6 +27,10 @@ To create orthographic view of given 3D model
 7. Select Base View, choose the required model orientation and place it on the drawing sheet.
 
 8. Use the Projected View command to generate the front, top and side orthographic views, then save the completed drawing.
+<img width="660" height="394" alt="image" src="https://github.com/user-attachments/assets/715a6f1b-8ace-499b-bf52-0ecac7b34096" />
+<img width="676" height="523" alt="image" src="https://github.com/user-attachments/assets/c37770f5-f47e-47bb-8dcb-adcab395dfbd" />
+<img width="640" height="484" alt="image" src="https://github.com/user-attachments/assets/67435d65-c10e-45bd-a6e2-60c47048ebfe" />
+<img width="595" height="543" alt="image" src="https://github.com/user-attachments/assets/5982801d-8be9-41cf-b1e8-8db4c97854ba" />
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
